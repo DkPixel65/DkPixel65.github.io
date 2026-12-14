@@ -288,6 +288,10 @@ nav .nav-contact:hover { color: #07110f; background: var(--accent); }
 .cover-dotnet { background: linear-gradient(125deg,#172e3c,#326277 65%,#182b35); }
 .cover-systems { background: linear-gradient(125deg,#202b32,#52636b 65%,#1d2b30); }
 .cover-sattva { background: linear-gradient(125deg,#421c3e,#a6479b 65%,#c070af); }
+.cover-sattva { position: relative; display: flex; min-height: 170px; overflow: hidden; }
+.cover-sattva img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; z-index: 0; }
+.cover-sattva > span, .cover-sattva > small { position: relative; z-index: 1; text-shadow: 0 2px 8px rgba(0,0,0,.8); }
+.featured-sattva > img { display: block; width: 100%; min-width: 0; height: 100%; min-height: 270px; max-height: 340px; object-fit: cover; }
 .project-info a.project-status { text-decoration: none; transition: color .2s ease; }
 .project-info a.project-status:hover { color: var(--accent); }
 .project-info { display: flex; flex-direction: column; align-items: flex-start; flex: 1; padding: 22px; }
