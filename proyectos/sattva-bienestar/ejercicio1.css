@@ -1,0 +1,25 @@
+*{margin:0;padding:0;box-sizing:border-box}
+*::before,*::after{box-sizing:border-box}
+body{background:#fff1ff;font-family:'Raleway',sans-serif;font-size:18px;color:#421c3e}
+ul{list-style:none}
+.contenedor{max-width:800px;width:calc(100% - 2rem);margin:50px auto;border-radius:10px;box-shadow:5px -5px 5px rgba(166,71,155,.25)}
+header{min-height:100px;padding:15px 30px;display:flex;align-items:center;justify-content:space-between;gap:20px;background:#c070af;color:#fff1ff;border-radius:10px 10px 0 0}
+header h1{font-family:'Sansita Swashed',cursive;font-weight:500;text-shadow:5px 5px 4px #a6479b}
+header img{width:70px;height:70px;object-fit:cover;border-radius:5px}
+.banda{min-height:40px;padding:5px 10px;text-align:center;background:#a6479b;color:#a6479b;transition:background 6s}
+.banda:hover{background:rgba(166,71,155,.25)}
+main{display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:center;column-gap:80px;row-gap:40px;padding:50px 30px}
+.imagen{width:100%;max-width:300px;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:5px;box-shadow:10px 10px 10px rgba(166,71,155,.25);transition:border-radius .4s,transform .4s}
+.imagen:hover{border-radius:20px}
+nav{width:200px;background:#a6479b;border-radius:5px 5px 0 0;box-shadow:10px 10px 10px rgba(166,71,155,.25)}
+nav a{display:block;padding:10px;text-align:center;text-decoration:none;color:#f0d8ed}
+nav a:hover,nav a:focus-visible{background:#f0d8ed;color:#a6479b;border-radius:5px 5px 0 0}
+footer{min-height:60px;padding:5px;display:flex;align-items:center;justify-content:center;background:rgba(166,71,155,.5);border-radius:0 0 10px 10px}
+.redes{display:flex;align-items:center;gap:20px}
+.redes a{color:inherit;font-size:3em;line-height:1;text-decoration:none}
+.redes a:hover,.redes a:focus-visible{color:#fff1ff}
+a:focus-visible{outline:3px solid #421c3e;outline-offset:2px}
+nav a:focus-visible{outline-color:#fff1ff;outline-offset:-3px}
+@media(hover:none){.banda{background:rgba(166,71,155,.25)}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}.imagen:hover{transform:none}}
+@media(max-width:520px){.contenedor{margin:20px auto}header{padding:14px 18px}header h1{font-size:1.35rem}header img{width:58px;height:58px}main{padding:30px 18px;gap:28px}.imagen{max-width:100%}nav{width:100%}.redes a{font-size:2.4em}}
