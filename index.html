@@ -1,76 +1,189 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DkPixel65 | Portfolio</title>
+    <meta name="description" content="Portfolio de DkPixel65: desarrollo web, aplicaciones y videojuegos.">
+    <title>DkPixel65 | Portfolio de desarrollo</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-    <header>
-        <h2>DkPixel65</h2>
-
-        <nav>
-            <a href="#inicio">Inicio</a>
+    <header class="site-header">
+        <a class="brand" href="#inicio">DK<span>PIXEL65</span></a>
+        <nav aria-label="Navegación principal">
             <a href="#sobre-mi">Sobre mí</a>
+            <a href="#tecnologias">Tecnologías</a>
             <a href="#proyectos">Proyectos</a>
-            <a href="#contacto">Contacto</a>
+            <a href="#contacto" class="nav-contact">Contacto</a>
         </nav>
     </header>
 
-    <section id="inicio">
-        <h1>Hola, soy desarrollador web</h1>
-        <p>Creo páginas web, aplicaciones y videojuegos.</p>
-        <a href="#proyectos">Ver mis proyectos</a>
-    </section>
+    <main>
+        <section id="inicio" class="hero">
+            <div class="hero-content">
+                <p class="eyebrow">PORTFOLIO · DESARROLLO DE APLICACIONES WEB</p>
+                <h1>Hola, soy <span>DkPixel65</span>.</h1>
+                <h2>Estudiante de DAW y creador de proyectos digitales.</h2>
+                <p class="hero-description">
+                    Me interesa el desarrollo web, la programación y la creación de aplicaciones y videojuegos.
+                    Aquí reúno proyectos personales y trabajos realizados durante mi formación.
+                </p>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="#proyectos">Explorar proyectos <span aria-hidden="true">↗</span></a>
+                    <a class="button button-secondary" href="#sobre-mi">Conocer mi perfil</a>
+                </div>
+            </div>
+            <div class="hero-aside" aria-label="Áreas de interés">
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+                <div class="hero-mark">DK<span>.</span></div>
+                <p>IDEAS → CÓDIGO → PROYECTOS</p>
+            </div>
+        </section>
 
-    <section id="sobre-mi">
-        <h2>Sobre mí</h2>
-        <p>
-            Soy estudiante de desarrollo web y me interesa
-            la programación, el diseño web y la creación
-            de aplicaciones y videojuegos.
-        </p>
-    </section>
+        <section id="sobre-mi" class="section about-section">
+            <div class="section-heading">
+                <p class="eyebrow">01 / SOBRE MÍ</p>
+                <h2>Un poco sobre mi recorrido</h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-intro">
+                    <h3>Aprender creando.</h3>
+                    <p>
+                        Soy estudiante de Desarrollo de Aplicaciones Web (DAW). Durante mi formación
+                        trabajo con distintas tecnologías para diseñar y construir páginas web,
+                        aplicaciones y proyectos interactivos.
+                    </p>
+                    <p>
+                        Me gusta llevar las ideas a la práctica: planificar una interfaz, desarrollar
+                        su funcionamiento, conectar datos cuando el proyecto lo necesita y corregir
+                        los problemas que aparecen durante el proceso.
+                    </p>
+                </div>
+                <div class="about-details">
+                    <div class="detail-item">
+                        <span class="detail-number">01</span>
+                        <div><h3>Desarrollo web</h3><p>Estructura, diseño adaptable e interacción en páginas web.</p></div>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-number">02</span>
+                        <div><h3>Aplicaciones y datos</h3><p>Prácticas con C#, ASP.NET Core y SQL Server.</p></div>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-number">03</span>
+                        <div><h3>Proyectos interactivos</h3><p>Videojuegos, mecánicas propias e interfaces dinámicas.</p></div>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-    <section id="proyectos">
-        <h2>Mis proyectos</h2>
+        <section id="tecnologias" class="section technologies-section">
+            <div class="section-heading">
+                <p class="eyebrow">02 / HERRAMIENTAS</p>
+                <h2>Tecnologías con las que he trabajado</h2>
+                <p class="section-lead">Una selección de lenguajes, herramientas y entornos utilizados en proyectos y prácticas.</p>
+            </div>
+            <div class="technology-list">
+                <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Python</span>
+                <span>C#</span><span>ASP.NET Core</span><span>SQL Server</span><span>Git / GitHub</span>
+                <span>WordPress</span><span>Linux</span>
+            </div>
+        </section>
 
-        <div class="proyectos-container">
+        <section id="proyectos" class="section projects-section">
+            <div class="section-heading projects-heading">
+                <div>
+                    <p class="eyebrow">03 / PORTFOLIO</p>
+                    <h2>Proyectos seleccionados</h2>
+                    <p class="section-lead">Proyectos personales, videojuegos y trabajos desarrollados durante DAW.</p>
+                </div>
+                <span class="project-count">PROYECTOS / EN CRECIMIENTO</span>
+            </div>
 
-            <article>
-                <h3>DW-Customs</h3>
-                <p>Proyecto web dedicado al mundo del tuning.</p>
-            </article>
+            <div class="project-group">
+                <div class="group-heading"><span>01</span><h3>Proyectos personales</h3></div>
+                <div class="project-grid">
+                    <article class="project-card">
+                        <div class="project-cover cover-pixel"><span>PIXEL<br>STATION</span><small>GAMES HUB</small></div>
+                        <div class="project-info">
+                            <p class="project-type">PORTAL DE VIDEOJUEGOS</p>
+                            <h4>Pixel Station</h4>
+                            <p>Plataforma web que reúne videojuegos propios, páginas de juego y sistemas de logros. Un proyecto en evolución centrado en la experiencia de usuario y la programación interactiva.</p>
+                            <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                            <span class="project-status">Proyecto personal</span>
+                        </div>
+                    </article>
+                    <article class="project-card">
+                        <div class="project-cover cover-games"><span>GAME<br>DEVELOPMENT</span><small>PROTOTYPES & MECHANICS</small></div>
+                        <div class="project-info">
+                            <p class="project-type">DESARROLLO DE VIDEOJUEGOS</p>
+                            <h4>Videojuegos y prototipos</h4>
+                            <p>Creación de juegos y experiencias interactivas como Neon Flight, Neon2048, CALDRIVANE y Pixel Colors, trabajando en sus mecánicas, interfaces y sistemas.</p>
+                            <div class="project-tags"><span>JavaScript</span><span>HTML</span><span>CSS</span></div>
+                            <span class="project-status">Colección de proyectos</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
 
-            <article>
-                <h3>Pixel Station</h3>
-                <p>Plataforma web de videojuegos propios.</p>
-            </article>
+            <div class="project-group">
+                <div class="group-heading"><span>02</span><h3>Proyectos académicos y prácticas</h3></div>
+                <div class="project-grid">
+                    <article class="project-card">
+                        <div class="project-cover cover-customs"><span>DW<br>CUSTOMS</span><small>WEB DESIGN / AUTOMOTIVE</small></div>
+                        <div class="project-info">
+                            <p class="project-type">DISEÑO Y DESARROLLO WEB</p>
+                            <h4>DW-Customs</h4>
+                            <p>Web de temática automovilística centrada en el tuning. Incluye presentación de vehículos, fichas, catálogo y comparaciones visuales de transformaciones.</p>
+                            <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>WordPress</span></div>
+                            <span class="project-status">Proyecto académico</span>
+                        </div>
+                    </article>
+                    <article class="project-card">
+                        <div class="project-cover cover-dotnet"><span>ASP.NET<br>+ SQL</span><small>APPLICATION DEVELOPMENT</small></div>
+                        <div class="project-info">
+                            <p class="project-type">APLICACIONES Y BASES DE DATOS</p>
+                            <h4>Aplicaciones con C# y SQL Server</h4>
+                            <p>Prácticas de desarrollo con ASP.NET Core, modelos, controladores, vistas, validaciones y conexión con bases de datos SQL Server.</p>
+                            <div class="project-tags"><span>C#</span><span>ASP.NET Core</span><span>SQL Server</span></div>
+                            <span class="project-status">Prácticas de DAW</span>
+                        </div>
+                    </article>
+                    <article class="project-card">
+                        <div class="project-cover cover-systems"><span>LINUX<br>& NETWORKS</span><small>SYSTEM ADMINISTRATION</small></div>
+                        <div class="project-info">
+                            <p class="project-type">SISTEMAS Y DESPLIEGUE</p>
+                            <h4>Administración de servidores</h4>
+                            <p>Prácticas de configuración de servicios y redes, incluyendo servidores Linux, DNS y servicios web.</p>
+                            <div class="project-tags"><span>Linux</span><span>DNS</span><span>Apache</span></div>
+                            <span class="project-status">Prácticas de DAW</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
 
-            <article>
-                <h3>Videojuegos</h3>
-                <p>Desarrollo de videojuegos con HTML, CSS y JavaScript.</p>
-            </article>
+            <!-- PLANTILLA: duplica este article para añadir nuevos proyectos.
+                 Sustituye el título, descripción, tecnologías y enlaces cuando los tengas.
+            -->
+            <div class="project-group future-projects">
+                <div class="group-heading"><span>03</span><h3>Más proyectos</h3></div>
+                <div class="add-project-card">
+                    <span class="add-icon">＋</span>
+                    <div><h4>Espacio para próximos proyectos</h4><p>Aquí se podrán incorporar nuevas webs, aplicaciones, videojuegos y trabajos de clase con su imagen, descripción y enlace.</p></div>
+                    <span class="project-status">En actualización</span>
+                </div>
+            </div>
+        </section>
 
-        </div>
-    </section>
+        <section id="contacto" class="section contact-section">
+            <p class="eyebrow">04 / CONTACTO</p>
+            <h2>¿Quieres ver más?</h2>
+            <p>Puedes consultar el código de mis proyectos y seguir los que vaya publicando en GitHub.</p>
+            <a class="button button-primary" href="https://github.com/DkPixel65" target="_blank" rel="noopener noreferrer">Visitar mi GitHub ↗</a>
+        </section>
+    </main>
 
-    <section id="contacto">
-        <h2>Contacto</h2>
-        <p>Puedes encontrarme en GitHub.</p>
-        <a href="https://github.com/DkPixel65" target="_blank">
-            Mi GitHub
-        </a>
-    </section>
-
-    <footer>
-        <p>© 2026 DkPixel65 - Portfolio personal</p>
-    </footer>
-
+    <footer><span>DKPIXEL65</span><p>Portfolio personal · <span id="current-year">2026</span></p><a href="#inicio">Volver arriba ↑</a></footer>
     <script src="script.js"></script>
-
 </body>
 </html>
