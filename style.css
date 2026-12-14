@@ -424,3 +424,6 @@ section.visible { opacity: 1; transform: translateY(0); }
   .quick-grid { grid-template-columns:1fr; }
   .subpage { padding-top:60px; }
 }
+
+/* Las páginas independientes no dependen del observador de animaciones. */
+.subpage { opacity: 1 !important; transform: none !important; }
