@@ -287,6 +287,9 @@ nav .nav-contact:hover { color: #07110f; background: var(--accent); }
 .cover-customs { background: linear-gradient(125deg,#382720,#8c5537 65%,#30221e); }
 .cover-dotnet { background: linear-gradient(125deg,#172e3c,#326277 65%,#182b35); }
 .cover-systems { background: linear-gradient(125deg,#202b32,#52636b 65%,#1d2b30); }
+.cover-sattva { background: linear-gradient(125deg,#421c3e,#a6479b 65%,#c070af); }
+.project-info a.project-status { text-decoration: none; transition: color .2s ease; }
+.project-info a.project-status:hover { color: var(--accent); }
 .project-info { display: flex; flex-direction: column; align-items: flex-start; flex: 1; padding: 22px; }
 .project-type { color: var(--accent); font-family: 'DM Mono', monospace; font-size: 9px; letter-spacing: 1.1px; margin-bottom: 8px; }
 .project-info h4 { font-size: 18px; letter-spacing: -.4px; margin-bottom: 8px; }
