@@ -377,3 +377,11 @@ section.visible { opacity: 1; transform: translateY(0); }
 @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
 }
+
+/* Sattva Bienestar: enlace destacado del proyecto */
+.project-cover.cover-sattva{display:flex;text-decoration:none;flex-direction:column;justify-content:center;align-items:center;gap:8px;color:#fff1ff;background:linear-gradient(135deg,#421c3e,#a6479b 65%,#c070af)}
+.project-cover.cover-sattva span{font-size:clamp(25px,4vw,38px);font-weight:800;line-height:.95;letter-spacing:.04em;text-align:center}
+.project-cover.cover-sattva small{font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.16em}
+.project-open{display:inline-flex;align-items:center;gap:12px;margin-top:14px;padding:10px 15px;border:1px solid var(--accent);border-radius:5px;color:var(--accent);font-family:'DM Mono',monospace;font-size:11px;text-decoration:none;transition:background .2s,color .2s}
+.project-open:hover{background:var(--accent);color:#10201e}
+.project-featured .project-cover{cursor:pointer}
