@@ -143,3 +143,61 @@ section.visible{opacity:1;transform:translateY(0)}
 @media(max-width:850px){.site-header{padding:0 5%}nav{gap:17px}.hero{grid-template-columns:1fr;gap:35px;padding:75px 0}.hero-aside{min-height:330px}.section{padding:70px 0}.about-grid{grid-template-columns:1fr;gap:35px}.technologies-section{padding:70px 5%}.projects-heading{align-items:flex-start;flex-direction:column}}
 @media(max-width:620px){.site-header{height:auto;min-height:74px;padding:14px 5%;flex-direction:column;gap:11px}.brand{font-size:19px}nav{width:100%;justify-content:center;flex-wrap:wrap;gap:9px 16px}nav a{font-size:11px}nav .nav-contact{padding:5px 10px}.hero{width:90%;padding:58px 0}.hero h1{letter-spacing:-1.8px}.hero-aside{min-height:260px}.section{width:90%;padding:58px 0}.project-grid,.category-grid,.quick-grid{grid-template-columns:1fr}.featured-sattva,.wide-category-card{grid-template-columns:1fr}.featured-sattva>img{min-height:220px}.featured-sattva>div{padding:25px}.wide-category-art{min-height:165px}.project-count{white-space:normal}.add-project-card{align-items:flex-start;flex-wrap:wrap}.add-project-card .project-status{margin-left:0}footer{flex-wrap:wrap;padding:20px 5%}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important}}
+
+/* ===== TEMA OSCURO ===== */
+:root{
+ --paper:#0b1016;--surface:#141d27;--ink:#edf2f7;--muted:#a3afbd;--line:#293542;
+ --accent:#55c7d5;--accent-dark:#2c9eae;--sage:#1b2931;--dark:#0b1016;
+ --content:1160px;--shadow:0 20px 55px rgba(0,0,0,.32)
+}
+body{background:var(--paper);color:var(--ink)}
+a{color:inherit}
+::selection{background:rgba(85,199,213,.3);color:#fff}
+.site-header{background:rgba(11,16,22,.94);border-bottom-color:var(--line)}
+.brand{color:var(--ink)}
+nav a{color:#aab6c3}
+nav a:hover,nav a.activo{color:var(--accent)}
+nav .nav-contact{color:#081116;background:var(--accent);border-color:var(--accent)}
+nav .nav-contact:hover{color:#081116;background:#7adbe5;border-color:#7adbe5}
+.eyebrow,.project-type,.group-heading span,.detail-number,.category-number{color:var(--accent)}
+.hero{border-bottom-color:var(--line)}
+.hero h1 span{color:var(--accent)}
+.hero h2{color:#c4ced8}
+.hero-description,.section-lead,.about-intro p,.detail-item p,.project-info>p:not(.project-type),
+.featured-sattva p:not(.project-type),.quick-grid p,.category-card p,.category-intro,
+.wide-category-card p:not(.project-type),.pixelstation-note,.pixelstation-panel,
+.add-project-card p,.contact-section>p:not(.eyebrow){color:var(--muted)}
+.button-secondary{color:var(--ink);border-color:#465564}
+.button-secondary:hover{border-color:var(--accent);background:#1b2935}
+.hero-aside{background:#1a2631}
+.hero-aside .hero-mark{background:rgba(11,16,22,.88);color:var(--ink)}
+.technologies-section,.contact-section{background:#101820;border-color:var(--line)}
+.technology-list span,.project-tags span{border-color:#344351;color:#c4d0dc;background:#1a2631}
+.project-count,footer{color:#8493a2}
+.project-card,.featured-sattva,.quick-grid a,.category-card,.wide-category-card,
+.tech-groups article{background:var(--surface);border-color:var(--line)}
+.project-card:hover,.featured-sattva:hover,.quick-grid a:hover,.category-card:hover{
+ border-color:var(--accent);box-shadow:var(--shadow)
+}
+.project-open{border-color:#465564;color:var(--ink)}
+.project-open:hover{background:var(--accent);border-color:var(--accent);color:#071116}
+.project-status{color:#9eabb8;border-left-color:var(--accent)}
+.cover-pixel{background:linear-gradient(125deg,#142f3a,#23616a)}
+.cover-games{background:linear-gradient(125deg,#22263e,#444b70)}
+.cover-customs{background:linear-gradient(125deg,#392c28,#79513e)}
+.cover-dotnet{background:linear-gradient(125deg,#172e45,#315c79)}
+.cover-systems{background:linear-gradient(125deg,#1d3432,#42665d)}
+.cover-sattva{background:linear-gradient(125deg,#3b303e,#73505d)}
+.category-symbol{color:#526b78}
+.category-link,footer a{color:var(--accent)}
+.wide-category-art{background:linear-gradient(135deg,#142f3a,#28616b)}
+.pixelstation-art{background:linear-gradient(135deg,#22263e,#4d5077)}
+.pixelstation-panel{background:#141d27;border-color:var(--line)}
+.pixelstation-panel h2{color:var(--ink)}
+.add-project-card{border-color:#465564;background:#111922}
+.add-icon{color:var(--accent);border-color:#38616a}
+.tech-groups article{background:#141d27}
+.contact-section{border-top-color:var(--line)}
+footer{border-top-color:var(--line)}
+footer>span{color:var(--ink)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important}}
