@@ -1,0 +1,44 @@
+@font-face { font-family: Ballpark; src: url("fonts/ballpark.ttf") format("truetype"); }
+@font-face { font-family: RobotoMono; src: url("fonts/RobotoMono-Regular.ttf") format("truetype"); }
+* { box-sizing: border-box; }
+body { margin: 0; padding: 0; background: #fff; color: #181818; font-family: RobotoMono, monospace; font-size: 12px; }
+#contenedor { width: 900px; max-width: 100%; margin: 0 auto; padding: 15px; background: url("images/yellow_background.png") repeat; overflow: hidden; }
+header h1 { margin: 10px 0 0; color: #760001; font-family: Ballpark, cursive; font-size: 36px; font-weight: normal; }
+header h2 { margin: 0; font-size: 16px; font-weight: normal; }
+nav { margin-bottom: 15px; }
+nav ul { margin: 8px 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 12px; }
+nav a { color: #181818; text-decoration: none; text-transform: uppercase; }
+nav a:hover, footer a:hover { color: #760001; }
+#banner { margin-bottom: 20px; }
+#banner figure { position: relative; margin: 0; width: 100%; }
+#banner img { display: block; width: 100%; height: auto; max-height: 300px; object-fit: cover; border-radius: 5px; box-shadow: 0 2px 5px #777; }
+#banner figcaption { position: absolute; bottom: 0; left: 0; width: 100%; padding: 10px; color: #fff; background: rgba(24,24,24,.85); font-size: 11px; }
+#banner figcaption a { float: right; margin-top: -3px; padding: 5px 10px; color: #fff; background: #760001; border-radius: 4px; text-decoration: none; }
+main { display: flex; align-items: flex-start; gap: 20px; }
+#articulos { width: 65%; min-width: 0; }
+article { margin-bottom: 20px; }
+article h1 { margin: 0 0 12px; padding-left: 35px; min-height: 28px; background: url("images/pin.png") no-repeat left center; background-size: 25px; font-size: 18px; font-weight: normal; text-transform: uppercase; }
+article p { margin: 0; text-align: justify; line-height: 1.4; }
+aside { width: 35%; padding: 12px; color: #fff; background: #760001; border-radius: 5px; box-shadow: 0 2px 5px #777; }
+aside h2 { margin: 0 0 10px; font-size: 14px; font-weight: normal; text-transform: uppercase; }
+aside img { display: block; width: 75%; max-width: 180px; height: auto; margin: 0 auto 12px; }
+aside p { line-height: 1.4; }
+.redes { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+.redes a { color: #fff; font-size: 15px; font-weight: bold; text-decoration: none; }
+form label { display: inline-block; width: 22%; margin: 7px 0; vertical-align: top; }
+form input, form textarea { width: 75%; margin: 5px 0; padding: 5px; border: 1px solid #ccc; background: #fff; font-family: RobotoMono, monospace; font-size: 12px; }
+form input { height: 22px; }
+form textarea { resize: vertical; }
+form button { margin-top: 8px; padding: 5px 10px; border: 0; border-radius: 4px; color: #fff; background: #760001; font-family: RobotoMono, monospace; font-size: 12px; cursor: pointer; }
+form button:hover { background: #a00001; }
+footer { display: grid; grid-template-columns: 1fr 1.2fr 1.2fr 1.2fr; gap: 15px; margin-top: 25px; padding-top: 5px; }
+footer h2 { margin: 0 0 10px; font-size: 12px; font-weight: normal; text-transform: uppercase; }
+footer p { margin: 5px 0; }
+footer ul { margin: 0; padding-left: 12px; color: #760001; }
+footer a { color: #760001; text-decoration: none; }
+.galeria { display: grid; grid-template-columns: 1fr 1fr; gap: 3px; }
+.galeria img { display: block; width: 100%; height: 75px; object-fit: cover; }
+footer video { display: block; width: 100%; height: auto; }
+.video-pendiente { padding: 12px; border: 1px dashed #760001; color: #760001; line-height: 1.6; }
+@media (max-width: 650px) { #contenedor { padding: 12px; } header h1 { font-size: 29px; } nav ul { gap: 10px; } main { flex-direction: column; } #articulos, aside { width: 100%; } aside img { width: 150px; } footer { grid-template-columns: 1fr 1fr; } #banner figcaption { position: static; line-height: 1.6; } #banner figcaption a { float: none; display: inline-block; margin-left: 8px; } }
+@media (max-width: 380px) { footer { grid-template-columns: 1fr; } form label { display: block; width: 100%; } form input, form textarea { width: 100%; } }
