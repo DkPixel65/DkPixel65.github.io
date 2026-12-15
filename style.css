@@ -312,7 +312,7 @@ footer>span{color:var(--ink)}
   height:100%;
   max-width:none;
   object-fit:cover;
-  object-position:center;
+  object-position:center 40%;
 }
 @media(max-width:620px){
   .pixelstation-card .pixelstation-art{min-height:180px;height:180px}
