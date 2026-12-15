@@ -247,3 +247,20 @@ footer>span{color:var(--ink)}
     min-height:108px;
   }
 }
+
+
+/* Python: ocupar todo el ancho de la cabecera sin bandas laterales */
+.category-symbol.python-symbol{
+  width:100%;
+  padding:0;
+  overflow:hidden;
+  background:#071321;
+}
+.category-symbol.python-symbol img{
+  display:block;
+  width:100%;
+  height:100%;
+  max-width:none;
+  object-fit:cover;
+  object-position:center;
+}
