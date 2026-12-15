@@ -273,3 +273,26 @@ footer>span{color:var(--ink)}
   object-fit:contain;
   object-position:center;
 }
+
+
+/* Imágenes de las tarjetas de categorías: imagen completa arriba y texto debajo */
+.category-symbol.category-image{
+  display:block;
+  width:100%;
+  height:auto;
+  min-height:0;
+  padding:0;
+  margin:0;
+  overflow:hidden;
+  line-height:0;
+  background:#071321;
+  border-bottom:1px solid #293b4b;
+}
+.category-symbol.category-image img{
+  display:block;
+  width:100%;
+  height:auto;
+  max-width:100%;
+  object-fit:contain;
+  object-position:center;
+}
