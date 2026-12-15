@@ -201,3 +201,8 @@ nav .nav-contact:hover{color:#081116;background:#7adbe5;border-color:#7adbe5}
 footer{border-top-color:var(--line)}
 footer>span{color:var(--ink)}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important}}
+
+
+/* Imagen de Python en la tarjeta de categorías */
+.category-symbol.python-symbol{height:112px;margin:18px 0 8px;display:flex;align-items:center;overflow:hidden;border-radius:4px;background:#071321}
+.category-symbol.python-symbol img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 48%;}
