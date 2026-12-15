@@ -303,16 +303,19 @@ footer>span{color:var(--ink)}
   min-height:210px;
   height:210px;
   padding:0;
-  display:block;
+  display:flex;
+  align-items:center;
+  justify-content:center;
   overflow:hidden;
+  background:#071321;
 }
 .pixelstation-art img{
   display:block;
-  width:100%;
-  height:100%;
+  width:92%;
+  height:92%;
   max-width:none;
-  object-fit:cover;
-  object-position:center 40%;
+  object-fit:contain;
+  object-position:center;
 }
 @media(max-width:620px){
   .pixelstation-card .pixelstation-art{min-height:180px;height:180px}
@@ -325,9 +328,9 @@ footer>span{color:var(--ink)}
   gap:26px;
   align-items:center;
 }
-.pixelstation-panel-art{
-  height:190px;
-  min-height:190px;
+ .pixelstation-panel-art{
+  height:210px;
+  min-height:210px;
   padding:0;
   border:1px solid #293b4b;
   border-radius:4px;
@@ -347,5 +350,5 @@ footer>span{color:var(--ink)}
 
 @media(max-width:620px){
   .pixelstation-panel-content{grid-template-columns:1fr}
-  .pixelstation-panel-art{height:150px;min-height:150px}
+  .pixelstation-panel-art{height:165px;min-height:165px}
 }
