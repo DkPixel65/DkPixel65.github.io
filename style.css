@@ -206,3 +206,21 @@ footer>span{color:var(--ink)}
 /* Imagen de Python en la tarjeta de categorías */
 .category-symbol.python-symbol{height:112px;margin:18px 0 8px;display:flex;align-items:center;overflow:hidden;border-radius:4px;background:#071321}
 .category-symbol.python-symbol img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 48%;}
+
+
+/* Tarjetas de categorías: composición visual unificada */
+.category-grid{gap:20px;align-items:stretch}
+.category-card{padding:0;overflow:hidden;display:flex;flex-direction:column;min-width:0;border-radius:8px;background:linear-gradient(180deg,#172330 0%,#121b25 100%);box-shadow:0 12px 30px rgba(0,0,0,.18)}
+.category-card:hover{transform:translateY(-5px);border-color:#55c7d5;box-shadow:0 18px 38px rgba(0,0,0,.3)}
+.category-symbol{height:178px;min-height:178px;margin:0;display:flex;align-items:center;justify-content:center;overflow:hidden;border-bottom:1px solid #293b4b;font-family:'DM Sans',Arial,sans-serif;font-size:66px;font-weight:800;letter-spacing:-4px;color:#dce8f1;background:radial-gradient(ellipse at 50% 40%,#29465b 0%,#172b3b 52%,#101a25 100%)}
+.symbol-interfaces{color:#8ed9e4;background:radial-gradient(ellipse at 50% 40%,#24515c 0%,#17313d 55%,#101a25 100%)}
+.symbol-dotnet{color:#a8c7f5;background:radial-gradient(ellipse at 50% 40%,#29466c 0%,#1a2e49 55%,#101a25 100%)}
+.symbol-javascript{color:#f4d66c;background:radial-gradient(ellipse at 50% 40%,#66572c 0%,#39351f 55%,#101a25 100%)}
+.category-symbol.python-symbol{height:178px;min-height:178px;margin:0;padding:10px 16px;background:#071321}
+.category-symbol.python-symbol img{width:100%;height:100%;object-fit:contain;object-position:center;display:block}
+.category-body{display:flex;flex-direction:column;align-items:flex-start;flex:1;padding:22px 24px 24px}
+.category-body h3{margin-top:8px;margin-bottom:8px;color:#edf2f7;font-family:'DM Sans',Arial,sans-serif;font-size:21px;font-weight:700;letter-spacing:-.4px}
+.category-body p{flex:1;margin:0;color:#aab8c5;font-size:12px;line-height:1.8}
+.category-body .category-link{margin-top:18px;font-size:11px;font-weight:800}
+.category-number{font-size:9px;letter-spacing:1.2px;color:#65cbd8}
+@media(max-width:620px){.category-symbol,.category-symbol.python-symbol{height:165px;min-height:165px}.category-body{padding:20px}}
