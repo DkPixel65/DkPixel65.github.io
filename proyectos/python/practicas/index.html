@@ -35,6 +35,14 @@
 .viewer-foot{padding:10px 20px;border-top:1px solid #263b4d;color:#8297aa;font-size:.78rem}
 .no-results{padding:12px;color:#91a5b8;font-size:.85rem}
 @media(max-width:700px){.practice-layout{grid-template-columns:minmax(0,1fr)!important}.practice-sidebar{position:relative!important;top:auto;max-height:unset}.group-list{max-height:50vh}.code-window{min-height:300px;max-height:60vh}}
+
+/* Barras de desplazamiento integradas en la estética oscura del portfolio */
+.group-list,.code-window{scrollbar-width:thin;scrollbar-color:#36566a #0a1520;scrollbar-gutter:stable}
+.group-list::-webkit-scrollbar,.code-window::-webkit-scrollbar{width:9px;height:9px}
+.group-list::-webkit-scrollbar-track,.code-window::-webkit-scrollbar-track{background:#0a1520;border-radius:10px}
+.group-list::-webkit-scrollbar-thumb,.code-window::-webkit-scrollbar-thumb{background:linear-gradient(180deg,#41677a,#294657);border:2px solid #0a1520;border-radius:10px}
+.group-list::-webkit-scrollbar-thumb:hover,.code-window::-webkit-scrollbar-thumb:hover{background:#65a6b2}
+.group-list::-webkit-scrollbar-corner,.code-window::-webkit-scrollbar-corner{background:#0a1520}
 </style></head>
 <body><header class="site-header"><a class="brand" href="../../../index.html">Portfolio<span>.</span></a><nav><a href="../../../index.html">Inicio</a><a href="../../../proyectos.html">Proyectos</a></nav></header>
 <main><section class="section subpage category-page"><p class="eyebrow">03.4 / ACADÉMICO · PYTHON</p><h1>Prácticas de Python</h1><p class="section-lead">Abre un bloque y selecciona cualquier ejercicio para consultar su código directamente en esta página.</p>
