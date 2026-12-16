@@ -81,7 +81,7 @@ async function loadCode(group,file,number,button){
  title.textContent="Ejercicio "+number;
  info.textContent=group+" · "+file;
  status.textContent="Cargando código…";output.className="";output.textContent="Cargando…";copy.disabled=true;selectedCode="";
- const url="./"+encodeURIComponent(group)+"/"+encodeURIComponent(file);
+ const url="https://raw.githubusercontent.com/DkPixel65/DkPixel65.github.io/main/proyectos/python/practicas/"+encodeURIComponent(group)+"/"+encodeURIComponent(file);
  try{
   const response=await fetch(url,{cache:"no-store"});
   if(!response.ok)throw new Error("No se pudo cargar el archivo (HTTP "+response.status+").");
