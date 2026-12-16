@@ -1,8 +1,8 @@
-@font-face { font-family: Ballpark; src: url("fonts/ballpark.ttf") format("truetype"); }
-@font-face { font-family: RobotoMono; src: url("fonts/RobotoMono-Regular.ttf") format("truetype"); }
+@font-face { font-family: Ballpark; src: url("../fonts/ballpark.ttf") format("truetype"); }
+@font-face { font-family: RobotoMono; src: url("../fonts/RobotoMono-Regular.ttf") format("truetype"); }
 * { box-sizing: border-box; }
 body { margin: 0; padding: 0; background: #fff; color: #181818; font-family: RobotoMono, monospace; font-size: 12px; }
-#contenedor { width: 900px; max-width: 100%; margin: 0 auto; padding: 15px; background: url("images/yellow_background.png") repeat; overflow: hidden; }
+#contenedor { width: 900px; max-width: 100%; margin: 0 auto; padding: 15px; background: url("../images/yellow_background.png") repeat; overflow: hidden; }
 header h1 { margin: 10px 0 0; color: #760001; font-family: Ballpark, cursive; font-size: 36px; font-weight: normal; }
 header h2 { margin: 0; font-size: 16px; font-weight: normal; }
 nav { margin-bottom: 15px; }
@@ -17,7 +17,7 @@ nav a:hover, footer a:hover { color: #760001; }
 main { display: flex; align-items: flex-start; gap: 20px; }
 #articulos { width: 65%; min-width: 0; }
 article { margin-bottom: 20px; }
-article h1 { margin: 0 0 12px; padding-left: 35px; min-height: 28px; background: url("images/pin.png") no-repeat left center; background-size: 25px; font-size: 18px; font-weight: normal; text-transform: uppercase; }
+article h1 { margin: 0 0 12px; padding-left: 35px; min-height: 28px; background: url("../images/pin.png") no-repeat left center; background-size: 25px; font-size: 18px; font-weight: normal; text-transform: uppercase; }
 article p { margin: 0; text-align: justify; line-height: 1.4; }
 aside { width: 35%; padding: 12px; color: #fff; background: #760001; border-radius: 5px; box-shadow: 0 2px 5px #777; }
 aside h2 { margin: 0 0 10px; font-size: 14px; font-weight: normal; text-transform: uppercase; }
