@@ -530,3 +530,42 @@ body:has(.page-hero) footer{min-height:60px;padding-top:12px;padding-bottom:12px
 @media(max-width:620px){
  .pixelstation-panel-art{height:190px;min-height:190px;padding:7px}
 }
+
+
+/* Botón de regreso: integrado en la paleta oscura y turquesa del portfolio */
+.back-top-wrap{
+ width:min(100% - 11%,var(--content));
+ margin:14px auto 0;
+}
+.back-top{
+ display:inline-flex;
+ align-items:center;
+ gap:9px;
+ min-height:38px;
+ padding:7px 13px;
+ border:1px solid #344655;
+ border-radius:4px;
+ background:#141d27;
+ color:#aebdca;
+ text-decoration:none;
+ font-size:11px;
+ font-weight:700;
+ letter-spacing:.15px;
+ box-shadow:none;
+ transition:background .2s,border-color .2s,color .2s,transform .2s;
+}
+.back-top span{
+ color:#55c7d5;
+ font-size:17px;
+ line-height:1;
+}
+.back-top:hover{
+ background:#1b2935;
+ border-color:#55c7d5;
+ color:#edf2f7;
+ transform:translateX(-2px);
+}
+@media(max-width:620px){
+ .back-top-wrap{margin-top:11px}
+ .back-top{min-height:36px;padding:7px 11px;font-size:10px}
+}
