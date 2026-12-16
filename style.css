@@ -569,3 +569,32 @@ body:has(.page-hero) footer{min-height:60px;padding-top:12px;padding-bottom:12px
  .back-top-wrap{margin-top:11px}
  .back-top{min-height:36px;padding:7px 11px;font-size:10px}
 }
+
+
+/* Pixel Station: eliminar el marco y hacer que la captura ocupe todo el ancho */
+.pixelstation-panel-art{
+ width:100%;
+ height:auto;
+ min-height:0;
+ padding:0;
+ border:0;
+ border-radius:0;
+ background:transparent;
+ overflow:visible;
+ display:block;
+}
+.pixelstation-panel-art img{
+ display:block;
+ width:100%;
+ height:auto;
+ max-width:100%;
+ max-height:none;
+ object-fit:initial;
+ object-position:center;
+}
+@media(max-width:850px){
+ .pixelstation-panel-art{height:auto;min-height:0}
+}
+@media(max-width:620px){
+ .pixelstation-panel-art{height:auto;min-height:0;padding:0}
+}
