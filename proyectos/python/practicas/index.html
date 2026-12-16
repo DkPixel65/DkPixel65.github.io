@@ -1,51 +1,46 @@
 <!DOCTYPE html>
-<html lang="es">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Prácticas de Python | Portfolio</title>
-<link rel="stylesheet" href="../../../style.css">
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prácticas de Python | Portfolio</title><link rel="stylesheet" href="../../../style.css">
 <style>
-.python-practices{display:grid;grid-template-columns:minmax(230px,300px) minmax(0,1fr);gap:24px;margin-top:30px;align-items:start}
-.practice-menu,.code-panel{background:#101d2a;border:1px solid #293b4b;border-radius:10px;overflow:hidden}
-.practice-menu{padding:18px;position:sticky;top:18px;max-height:72vh;overflow-y:auto}
-.practice-menu h2,.code-panel h2{margin:0 0 14px;color:#65cbd8;font-size:1.05rem}
-.practice-group{border-top:1px solid #293b4b;padding:10px 0}
-.practice-group summary{cursor:pointer;color:#e5edf4;font-weight:700;list-style:none;display:flex;justify-content:space-between;align-items:center}
+.practice-layout{display:grid;grid-template-columns:310px minmax(0,1fr);gap:22px;margin:30px 0;align-items:start}
+.practice-sidebar,.practice-viewer{background:#0d1925;border:1px solid #263b4d;border-radius:12px;overflow:hidden}
+.practice-sidebar{position:sticky;top:18px;max-height:76vh;display:flex;flex-direction:column}
+.sidebar-head{padding:18px;border-bottom:1px solid #263b4d}
+.sidebar-head h2{margin:0 0 12px;color:#e8f0f7;font-size:1.05rem}
+.practice-search{width:100%;box-sizing:border-box;background:#08121c;border:1px solid #34495b;border-radius:7px;padding:11px 12px;color:#e8f0f7;font:inherit;outline:none}
+.practice-search:focus{border-color:#65cbd8}
+.group-list{padding:10px;overflow:auto}
+.practice-group{margin-bottom:8px;border:1px solid #263b4d;border-radius:8px;background:#111f2d;overflow:hidden}
+.practice-group summary{padding:12px 13px;cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:8px;color:#dce7f1;font-weight:700}
 .practice-group summary::-webkit-details-marker{display:none}
-.practice-group summary:after{content:"＋";color:#65cbd8}
+.practice-group summary:after{content:"＋";color:#65cbd8;font-size:1.1rem}
 .practice-group[open] summary:after{content:"−"}
-.practice-list{display:grid;gap:6px;padding-top:10px}
-.practice-choice{width:100%;text-align:left;background:#142536;color:#cbd8e4;border:1px solid transparent;border-radius:6px;padding:9px 11px;cursor:pointer;font:inherit;font-size:.88rem}
-.practice-choice:hover,.practice-choice.active{border-color:#65cbd8;color:#65cbd8;background:#182e40}
-.code-panel{min-width:0}
-.code-heading{padding:18px 20px;border-bottom:1px solid #293b4b;display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}
-.code-heading h2{margin:0}
-.code-heading p{margin:5px 0 0;color:#91a5b8;font-size:.85rem}
-.copy-code{background:transparent;color:#65cbd8;border:1px solid #3b6975;border-radius:6px;padding:8px 12px;cursor:pointer}
-.code-content{margin:0;padding:20px;overflow:auto;min-height:360px;max-height:70vh;background:#09131e;color:#dce7f1;font: .88rem/1.65 Consolas,Monaco,monospace;white-space:pre}
-.code-content code{font:inherit}
-.code-empty{padding:50px 24px;text-align:center;color:#91a5b8}
-@media(max-width:800px){.python-practices{grid-template-columns:1fr}.practice-menu{position:static;max-height:none}.code-content{min-height:280px;font-size:.8rem}}
-</style>
-</head>
-<body>
-<header class="site-header"><a class="brand" href="../../../index.html">Portfolio<span>.</span></a><nav><a href="../../../index.html">Inicio</a><a href="../../../proyectos.html">Proyectos</a></nav></header>
-<main><section class="section subpage category-page">
-<p class="eyebrow">03.4 / ACADÉMICO · PYTHON</p>
-<h1>Prácticas de Python</h1>
-<p class="section-lead">Selecciona un bloque y después el ejercicio que quieras consultar. El código aparecerá aquí mismo.</p>
-<div class="python-practices">
-<aside class="practice-menu"><h2>Índice de prácticas</h2><div id="groups"></div></aside>
-<section class="code-panel" aria-live="polite">
-<div class="code-heading"><div><h2 id="code-title">Código del ejercicio</h2><p id="code-subtitle">Elige una práctica del menú de la izquierda.</p></div><button class="copy-code" id="copy-code" type="button" disabled>Copiar código</button></div>
-<pre class="code-content"><code id="code-view" class="code-empty">Selecciona un ejercicio para visualizar su código.</code></pre>
-</section>
-</div>
-<a class="project-open" href="../../python.html">← Volver a Python</a>
-</section></main>
+.group-count{margin-left:auto;background:#20384a;color:#8fdce5;padding:3px 8px;border-radius:20px;font-size:.75rem;font-weight:600}
+.exercise-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;padding:0 9px 10px}
+.exercise-button{min-width:0;text-align:left;background:#172a3b;border:1px solid transparent;border-radius:6px;color:#bdcbd8;padding:9px 10px;cursor:pointer;font:inherit;font-size:.83rem;transition:.15s}
+.exercise-button:hover{border-color:#4a8794;color:#fff;background:#1b3448}
+.exercise-button.active{background:#17404a;border-color:#65cbd8;color:#8fe5ee}
+.practice-viewer{min-width:0}
+.viewer-head{padding:19px 22px;border-bottom:1px solid #263b4d;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.viewer-head h2{margin:0;color:#e8f0f7;font-size:1.15rem}
+.viewer-head p{margin:6px 0 0;color:#8fa4b7;font-size:.86rem}
+.copy-button{border:1px solid #4d8793;background:#132b3a;color:#8fe5ee;border-radius:7px;padding:9px 13px;cursor:pointer;font:inherit}
+.copy-button:disabled{opacity:.4;cursor:not-allowed}
+.code-window{margin:0;background:#07111b;min-height:440px;max-height:72vh;overflow:auto;padding:22px;color:#dce7f1;font: .9rem/1.7 Consolas,Monaco,monospace;white-space:pre;tab-size:4}
+.code-window code{font:inherit}
+.code-placeholder{color:#8297aa;font-family:inherit;white-space:pre-wrap}
+.viewer-foot{padding:10px 20px;border-top:1px solid #263b4d;color:#8297aa;font-size:.78rem}
+.no-results{padding:12px;color:#91a5b8;font-size:.85rem}
+@media(max-width:850px){.practice-layout{grid-template-columns:1fr}.practice-sidebar{position:static;max-height:unset}.group-list{max-height:50vh}.code-window{min-height:300px;max-height:60vh}}
+</style></head>
+<body><header class="site-header"><a class="brand" href="../../../index.html">Portfolio<span>.</span></a><nav><a href="../../../index.html">Inicio</a><a href="../../../proyectos.html">Proyectos</a></nav></header>
+<main><section class="section subpage category-page"><p class="eyebrow">03.4 / ACADÉMICO · PYTHON</p><h1>Prácticas de Python</h1><p class="section-lead">Abre un bloque y selecciona cualquier ejercicio para consultar su código directamente en esta página.</p>
+<div class="practice-layout">
+<aside class="practice-sidebar"><div class="sidebar-head"><h2>Índice de ejercicios <span style="color:#65cbd8">· 75</span></h2><input id="practice-search" class="practice-search" type="search" placeholder="Buscar ejercicio o bloque..."></div><div class="group-list" id="group-list"></div></aside>
+<section class="practice-viewer" aria-live="polite"><div class="viewer-head"><div><h2 id="selected-title">Selecciona un ejercicio</h2><p id="selected-info">El código aparecerá en este panel.</p></div><button id="copy-button" class="copy-button" type="button" disabled>Copiar código</button></div><pre class="code-window"><code id="code-output" class="code-placeholder">← Elige un bloque y pulsa uno de sus ejercicios.</code></pre><div class="viewer-foot" id="code-status">Visor de código Python · 75 prácticas</div></section>
+</div><a class="project-open" href="../../python.html">← Volver a Python</a></section></main>
 <script>
-const practiceGroups = {
+const groups={
 "P1":["ej1P1.py","ej2P1.py","ej3P1.py","ej4P1.py","ej5P1.py"],
 "P1.2":["ej1P1.2.py","ej2P1.2.py","ej3P1.2.py","ej4P1.2.py","ej5P1.2.py","ej6P1.2.py","ej7P1.2.py","ej8P1.2.py","ej9P1.2.py"],
 "P2":["ej1P2.py","ej2P2.py","ej3P2.py","ej4P2.py","ej5P2.py"],
@@ -56,59 +51,50 @@ const practiceGroups = {
 "P3.2":["Ej1P3.2.py","Ej2P3.2.py","Ej3P3.2.py"],
 "P4":["ej1.py","ej2.py","ej3.py","ej4.py","ej5.py","ej6.py","ej7.py","ej8.py","ej9.py"]
 };
-const groupsRoot=document.getElementById("groups");
-const codeView=document.getElementById("code-view");
-const codeTitle=document.getElementById("code-title");
-const codeSubtitle=document.getElementById("code-subtitle");
-const copyButton=document.getElementById("copy-code");
-let currentCode="";
-for(const [group,files] of Object.entries(practiceGroups)){
- const details=document.createElement("details");
- details.className="practice-group";
- const summary=document.createElement("summary");
- summary.textContent=group+" · "+files.length+" ejercicios";
- details.appendChild(summary);
- const list=document.createElement("div");
- list.className="practice-list";
- for(const file of files){
-  const button=document.createElement("button");
-  button.type="button";
-  button.className="practice-choice";
-  button.textContent=file.replace(/\.py$/i,"").replace(/^ej/i,"Ejercicio ");
-  button.addEventListener("click",()=>loadPractice(group,file,button));
-  list.appendChild(button);
+const root=document.getElementById("group-list"), search=document.getElementById("practice-search");
+const output=document.getElementById("code-output"), title=document.getElementById("selected-title"), info=document.getElementById("selected-info"), status=document.getElementById("code-status"), copy=document.getElementById("copy-button");
+let selectedCode="", selectedButton=null;
+function makeMenu(filter=""){
+ root.innerHTML="";
+ let visible=0;
+ for(const [group,files] of Object.entries(groups)){
+  const matches=files.map((file,index)=>({file,index})).filter(x=>(group+" Ejercicio "+(x.index+1)+" "+x.file).toLowerCase().includes(filter.toLowerCase()));
+  if(!matches.length)continue;
+  visible+=matches.length;
+  const details=document.createElement("details");details.className="practice-group";details.open=!!filter;
+  const summary=document.createElement("summary");summary.append(document.createTextNode(group));
+  const count=document.createElement("span");count.className="group-count";count.textContent=matches.length+" ejercicios";summary.append(count);details.append(summary);
+  const list=document.createElement("div");list.className="exercise-list";
+  for(const item of matches){
+   const button=document.createElement("button");button.type="button";button.className="exercise-button";button.textContent="Ejercicio "+(item.index+1);
+   button.title=item.file;
+   button.addEventListener("click",()=>loadCode(group,item.file,item.index+1,button));
+   list.append(button);
+  }
+  details.append(list);root.append(details);
  }
- details.appendChild(list);
- groupsRoot.appendChild(details);
+ if(!visible){const empty=document.createElement("p");empty.className="no-results";empty.textContent="No se han encontrado ejercicios.";root.append(empty);}
 }
-async function loadPractice(group,file,button){
- document.querySelectorAll(".practice-choice").forEach(item=>item.classList.remove("active"));
- button.classList.add("active");
- const encodedGroup=encodeURIComponent(group);
- const encodedFile=encodeURIComponent(file);
- const url="https://raw.githubusercontent.com/DkPixel65/DkPixel65.github.io/main/proyectos/python/practicas/"+encodedGroup+"/"+encodedFile;
- codeTitle.textContent=file;
- codeSubtitle.textContent=group+" · Cargando código…";
- codeView.className="";
- codeView.textContent="Cargando…";
- copyButton.disabled=true;
+async function loadCode(group,file,number,button){
+ if(selectedButton)selectedButton.classList.remove("active");
+ selectedButton=button;button.classList.add("active");
+ title.textContent="Ejercicio "+number;
+ info.textContent=group+" · "+file;
+ status.textContent="Cargando código…";output.className="";output.textContent="Cargando…";copy.disabled=true;selectedCode="";
+ const url="./"+encodeURIComponent(group)+"/"+encodeURIComponent(file);
  try{
-  const response=await fetch(url);
-  if(!response.ok) throw new Error("No se ha podido cargar el archivo ("+response.status+").");
-  currentCode=await response.text();
-  codeView.textContent=currentCode || "(El archivo está vacío.)";
-  codeSubtitle.textContent=group+" · "+currentCode.split("\n").length+" líneas";
-  copyButton.disabled=!currentCode;
+  const response=await fetch(url,{cache:"no-store"});
+  if(!response.ok)throw new Error("No se pudo cargar el archivo (HTTP "+response.status+").");
+  selectedCode=await response.text();
+  output.textContent=selectedCode||"(Este archivo está vacío.)";
+  status.textContent=selectedCode.split("\n").length+" líneas de código · "+file;
+  copy.disabled=!selectedCode;
  }catch(error){
-  codeView.textContent=error.message+" Comprueba que el archivo esté publicado en GitHub.";
-  codeSubtitle.textContent=group;
-  currentCode="";
+  output.textContent=error.message+"\n\nRuta solicitada: "+url;
+  status.textContent="Error al cargar el ejercicio";selectedCode="";
  }
 }
-copyButton.addEventListener("click",async()=>{
- if(!currentCode)return;
- try{await navigator.clipboard.writeText(currentCode);copyButton.textContent="Copiado";setTimeout(()=>copyButton.textContent="Copiar código",1400);}
- catch{copyButton.textContent="No se pudo copiar";}
-});
-</script>
-</body></html>
+search.addEventListener("input",()=>makeMenu(search.value.trim()));
+copy.addEventListener("click",async()=>{if(!selectedCode)return;try{await navigator.clipboard.writeText(selectedCode);copy.textContent="Copiado";setTimeout(()=>copy.textContent="Copiar código",1300);}catch{copy.textContent="No se pudo copiar";}});
+makeMenu();
+</script></body></html>
