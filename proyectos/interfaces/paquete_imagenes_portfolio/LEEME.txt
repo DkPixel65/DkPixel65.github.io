@@ -1,0 +1,13 @@
+PAQUETE DE RECURSOS PARA EL PORTFOLIO
+
+Descomprime el contenido de este ZIP en la carpeta raíz del repositorio
+DkPixel65.github.io, manteniendo la estructura de carpetas. Si pregunta si
+quieres combinar carpetas o reemplazar archivos, acepta combinar; reemplaza
+solo si GitHub te indica que el archivo ya existe y quieres actualizarlo.
+
+Incluye:
+- Ejercicio 2: imágenes del gimnasio y documento/condiciones.pdf.
+- Ejercicio 4: imágenes, fuentes y el vídeo que enlaza la página.
+- Sattva / Ejercicio 1: fondo.jpg y logo.jpg en la ruta actual de fotos.
+
+El Ejercicio 3 no necesita imágenes externas.
