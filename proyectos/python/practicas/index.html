@@ -2,7 +2,10 @@
 <html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Prácticas de Python | Portfolio</title><link rel="stylesheet" href="../../../style.css">
 <style>
-.category-page,.practice-layout,.practice-sidebar,.practice-viewer,.code-window,.code-window code{opacity:1!important;visibility:visible!important;transform:none!important}\n.code-window{display:block!important;color:#dce7f1!important;background:#07111b!important;font-size:15px!important;line-height:1.7!important}\n.code-window code{display:block!important;color:inherit!important;white-space:pre!important;font:inherit!important}\n.practice-layout{display:grid;grid-template-columns:310px minmax(0,1fr);gap:22px;margin:30px 0;align-items:start}
+.category-page,.practice-layout,.practice-sidebar,.practice-viewer,.code-window,.code-window code{opacity:1!important;visibility:visible!important;transform:none!important}
+.code-window{display:block!important;color:#dce7f1!important;background:#07111b!important;font-size:15px!important;line-height:1.7!important}
+.code-window code{display:block!important;color:inherit!important;white-space:pre!important;font:inherit!important}
+.practice-layout{display:grid;grid-template-columns:310px minmax(0,1fr);gap:22px;margin:30px 0;align-items:start}
 .practice-sidebar,.practice-viewer{background:#0d1925;border:1px solid #263b4d;border-radius:12px;overflow:hidden}
 .practice-sidebar{position:sticky;top:18px;max-height:76vh;display:flex;flex-direction:column}
 .sidebar-head{padding:18px;border-bottom:1px solid #263b4d}
@@ -37,7 +40,7 @@
 <main><section class="section subpage category-page"><p class="eyebrow">03.4 / ACADÉMICO · PYTHON</p><h1>Prácticas de Python</h1><p class="section-lead">Abre un bloque y selecciona cualquier ejercicio para consultar su código directamente en esta página.</p>
 <div class="practice-layout">
 <aside class="practice-sidebar"><div class="sidebar-head"><h2>Índice de ejercicios <span style="color:#65cbd8">· 75</span></h2><input id="practice-search" class="practice-search" type="search" placeholder="Buscar ejercicio o bloque..."></div><div class="group-list" id="group-list"></div></aside>
-<section class="practice-viewer" aria-live="polite"><div class="viewer-head"><div><h2 id="selected-title">Selecciona un ejercicio</h2><p id="selected-info">El código aparecerá en este panel.</p></div><button id="copy-button" class="copy-button" type="button" disabled>Copiar código</button></div><pre class="code-window"><code id="code-output" class="code-placeholder">← Elige un bloque y pulsa uno de sus ejercicios.</code></pre><div class="viewer-foot" id="code-status">Visor de código Python · 75 prácticas</div></section>
+<div class="practice-viewer" aria-live="polite"><div class="viewer-head"><div><h2 id="selected-title">Selecciona un ejercicio</h2><p id="selected-info">El código aparecerá en este panel.</p></div><button id="copy-button" class="copy-button" type="button" disabled>Copiar código</button></div><pre class="code-window"><code id="code-output" class="code-placeholder">← Elige un bloque y pulsa uno de sus ejercicios.</code></pre><div class="viewer-foot" id="code-status">Visor de código Python · 75 prácticas</div></section>
 </div><a class="project-open" href="../../python.html">← Volver a Python</a></section></main>
 <script>
 const groups={
@@ -87,10 +90,13 @@ async function loadCode(group,file,number,button){
   if(!response.ok)throw new Error("No se pudo cargar el archivo (HTTP "+response.status+").");
   selectedCode=await response.text();
   output.textContent=selectedCode||"(Este archivo está vacío.)";
-  status.textContent=selectedCode.split("\n").length+" líneas de código · "+file;
+  status.textContent=selectedCode.split("
+").length+" líneas de código · "+file;
   copy.disabled=!selectedCode;
  }catch(error){
-  output.textContent=error.message+"\n\nRuta solicitada: "+url;
+  output.textContent=error.message+"
+
+Ruta solicitada: "+url;
   status.textContent="Error al cargar el ejercicio";selectedCode="";
  }
 }
