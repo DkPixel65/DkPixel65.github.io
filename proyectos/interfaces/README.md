@@ -7,12 +7,16 @@ Esta carpeta contiene los ejercicios de HTML y CSS enlazados desde `../interface
 ```text
 proyectos/
 ├── interfaces.html
-├── sattva-bienestar/                 # Ejercicio 1: Sattva Bienestar
-│   ├── index.html
-│   ├── ejercicio1.css
-│   └── fotos/
 └── interfaces/
     ├── README.md
+    ├── ejercicio1/                  # Sattva Bienestar
+    │   ├── index.html
+    │   ├── quienes-somos.html
+    │   ├── servicios.html
+    │   ├── galeria.html
+    │   ├── contacto.html
+    │   ├── ejercicio1.css
+    │   └── fotos/
     ├── ejercicio2/                  # MY GYM
     │   ├── index.html
     │   ├── usuarios.html
@@ -30,4 +34,4 @@ proyectos/
         └── media/tajmahalvideo.mp4
 ```
 
-Cada ejercicio mantiene sus recursos dentro de su propia carpeta. Las rutas de imágenes, fuentes, vídeo y hojas de estilo son relativas a la página o al CSS que las utiliza.
+Cada práctica mantiene sus recursos dentro de su propia carpeta. Las rutas de imágenes, fuentes, vídeo y hojas de estilo son relativas a la página o al CSS que las utiliza.
