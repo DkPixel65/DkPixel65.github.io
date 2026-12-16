@@ -357,3 +357,84 @@ footer>span{color:var(--ink)}
 .wide-category-card .game-art-image{height:220px;min-height:220px;padding:0;display:block;overflow:hidden;background:#071321;line-height:0}
 .wide-category-card .game-art-image img{display:block;width:100%;height:100%;max-width:none;object-fit:cover;object-position:center}
 @media(max-width:620px){.wide-category-card .game-art-image{height:190px;min-height:190px}}
+
+
+/* ===== Ajustes de composición de las páginas principales ===== */
+/* Inicio: una única pantalla compacta en escritorio */
+.page-hero{
+  min-height:calc(100svh - 142px);
+  padding:34px 0;
+  gap:48px;
+}
+.page-hero .hero-aside{min-height:340px}
+.page-hero .hero-content{padding:8px 0}
+.page-hero .eyebrow{margin-bottom:14px}
+.page-hero h1{font-size:clamp(42px,5vw,64px);margin-bottom:16px}
+.page-hero h2{font-size:clamp(16px,1.7vw,20px);margin-bottom:12px}
+.page-hero .hero-description{font-size:13px;line-height:1.8}
+.page-hero .hero-actions{margin-top:22px}
+body:has(.page-hero) footer{min-height:60px;padding-top:12px;padding-bottom:12px}
+@media(max-width:850px){
+ .page-hero{min-height:auto;padding:48px 0;gap:28px}
+ .page-hero .hero-aside{min-height:260px}
+}
+@media(max-width:620px){
+ .page-hero{padding:38px 0}
+ .page-hero .hero-aside{min-height:210px}
+}
+
+/* Sobre mí: presentación más clara y con jerarquía visual */
+.page-kicker{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-bottom:8px}
+.page-kicker .eyebrow{margin-bottom:12px}
+.page-kicker>span{color:#718494;font-size:9px;font-weight:800;letter-spacing:1.5px}
+.about-page .section-lead,.technologies-page .section-lead{max-width:680px;margin-bottom:34px}
+.about-page .about-grid{margin-top:28px;gap:54px;align-items:stretch}
+.about-page .about-intro{padding:30px 32px;border:1px solid #293b4b;border-radius:8px;background:linear-gradient(145deg,#172432,#111a24)}
+.about-label{display:inline-block;margin-bottom:13px;color:#55c7d5;font-size:9px;font-weight:800;letter-spacing:1.6px}
+.about-page .about-intro h2{font-family:'DM Sans',Arial,sans-serif;font-size:clamp(23px,3vw,31px);line-height:1.2;color:#edf2f7;margin-bottom:17px}
+.about-page .about-intro p{font-size:13px;line-height:1.9}
+.text-link{display:inline-flex;align-items:center;gap:12px;margin-top:12px;color:#55c7d5;text-decoration:none;font-size:11px;font-weight:800}
+.text-link:hover{color:#91e7ef}
+.about-page .about-details{border:1px solid #293b4b;border-radius:8px;padding:8px 22px;background:#111a24}
+.about-page .detail-item{padding:22px 4px;border-bottom-color:#293542}
+.about-page .detail-item:last-child{border-bottom:0}
+.about-page .detail-number{font-size:12px;padding-top:2px}
+.about-page .detail-item h3{font-size:15px;color:#edf2f7}
+.about-page .detail-item p{font-size:12px;line-height:1.7}
+
+/* Tecnologías: tarjetas ordenadas y etiquetas más legibles */
+.technologies-page .tech-groups{max-width:none;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:30px}
+.technologies-page .tech-card{min-height:220px;padding:24px;border:1px solid #293b4b;border-radius:8px;background:linear-gradient(155deg,#172432,#111a24);display:flex;flex-direction:column;justify-content:space-between}
+.tech-card-heading{display:flex;gap:14px;align-items:flex-start}
+.tech-card-heading>span{display:grid;place-items:center;flex:0 0 34px;height:34px;border:1px solid #38616a;border-radius:6px;color:#55c7d5;font-size:10px;font-weight:800}
+.tech-card-heading h2{font-family:'DM Sans',Arial,sans-serif;color:#edf2f7;font-size:17px;margin:2px 0 5px}
+.tech-card-heading p{color:#91a1af;font-size:11px;line-height:1.6}
+.technologies-page .technology-list{gap:7px;margin-top:25px}
+.technologies-page .technology-list span{padding:7px 10px;border:1px solid #344655;border-radius:4px;background:#1a2936;color:#cbd7e1;font-size:10px}
+.tech-footnote{margin-top:22px;color:#8495a4;font-size:10px;letter-spacing:.3px}
+@media(max-width:850px){
+ .technologies-page .tech-groups{grid-template-columns:1fr;gap:12px}
+ .technologies-page .tech-card{min-height:0;gap:20px}
+ .about-page .about-grid{grid-template-columns:1fr;gap:18px}
+}
+@media(max-width:620px){
+ .page-kicker{align-items:flex-start;flex-direction:column;gap:0}
+ .about-page .about-intro{padding:24px}
+ .about-page .about-details{padding:5px 16px}
+}
+
+/* Pixel Station: utilizar la captura real de la web y mostrarla completa */
+.pixelstation-card{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}
+.pixelstation-card .pixelstation-art{
+ min-height:260px;height:260px;padding:12px;
+ display:flex;align-items:center;justify-content:center;
+ overflow:hidden;background:#0d0920;
+}
+.pixelstation-art img{
+ display:block;width:100%;height:100%;max-width:100%;
+ object-fit:contain;object-position:center;
+}
+@media(max-width:620px){
+ .pixelstation-card{grid-template-columns:1fr}
+ .pixelstation-card .pixelstation-art{min-height:210px;height:210px}
+}
