@@ -90,13 +90,10 @@ async function loadCode(group,file,number,button){
   if(!response.ok)throw new Error("No se pudo cargar el archivo (HTTP "+response.status+").");
   selectedCode=await response.text();
   output.textContent=selectedCode||"(Este archivo está vacío.)";
-  status.textContent=selectedCode.split("
-").length+" líneas de código · "+file;
+  status.textContent=selectedCode.split("\n").length+" líneas de código · "+file;
   copy.disabled=!selectedCode;
  }catch(error){
-  output.textContent=error.message+"
-
-Ruta solicitada: "+url;
+  output.textContent=error.message+"\n\nRuta solicitada: "+url;
   status.textContent="Error al cargar el ejercicio";selectedCode="";
  }
 }
